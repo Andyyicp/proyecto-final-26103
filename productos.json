@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "nombre": "Mouse",
+        "categoria": "Tecnologia",
+        "precio": 1.0
+    },
+    {
+        "id": 2,
+        "nombre": "Teclado",
+        "categoria": "Tec",
+        "precio": 2000.0
+    },
+    {
+        "id": 3,
+        "nombre": "cls",
+        "categoria": "Limpieza",
+        "precio": 5000.0
+    }
+]
